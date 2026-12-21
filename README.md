@@ -97,10 +97,7 @@ Class imbalance remains a limitation of the project.
 - `requirements.txt`: Project dependencies.
 - `README.md`: Project documentation.
 
-## Academic Information
+## Student Information
 
-Machine Learning Course Project
-
-College of Information Technology
-
-Palestine Polytechnic University (PPU)
+- Student Name: Asia Jadalla
+- Student ID: 231089
